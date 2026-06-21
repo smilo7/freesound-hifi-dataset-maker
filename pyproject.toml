@@ -1,0 +1,12 @@
+[project]
+name = "freesound-hifi-dataset-maker"
+version = "0.1.0"
+description = "Download native-48kHz WAV files from Freesound (BSD, FSL10K, or ID lists)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.0",
+    "requests>=2.34.2",
+    "soundfile>=0.14.0",
+    "tqdm>=4.68.3",
+]
