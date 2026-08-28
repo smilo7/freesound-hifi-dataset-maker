@@ -1,4 +1,4 @@
-.env
+.env*
 .fs_token.json
 
 # Python-generated files

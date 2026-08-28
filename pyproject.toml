@@ -5,8 +5,17 @@ description = "Download native-48kHz WAV files from Freesound (BSD, FSL10K, or I
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "matplotlib>=3.11.1",
     "python-dotenv>=1.0",
     "requests>=2.34.2",
     "soundfile>=0.14.0",
     "tqdm>=4.68.3",
+]
+
+[dependency-groups]
+notebook = [
+    "ipyevents>=2.0.4",
+    "ipykernel>=7.3.0",
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.6.2",
 ]
